@@ -824,6 +824,7 @@ AI agents purpose-built for workflow automation, CRM, sales, HR, and general bus
 | [SalesCloser AI](https://salescloser.ai/) | Sales Agent | Automated sales conversations, lead qualification | Conversation workflow, CRM sync, follow-up tasks |
 | [ShopPal](https://shoppal.ai/) | Shopping Agent | Shopping assistant for e-commerce workflows | Automatic deals/coupons, browser |
 | [Shortwave](https://shortwave.com) | Email Assistant | AI-powered email client and productivity platform | Email automation, intelligent inbox, communication optimization |
+| [Sofia](https://www.sofia-post.com/en) | Social Media Assistant | Drafts social captions from photos and short instructions for small businesses | WhatsApp photo intake, caption editing, post scheduling |
 | [Spell](https://spell.so) | Writing Assistant | AI writing assistant for content creation and editing | Writing enhancement, content generation, editing assistance |
 | [Spinach AI](https://spinach.io) | Meeting Assistant | AI assistant for meeting management and productivity | Meeting automation, note-taking, action item tracking |
 | [Starizon AI](https://starizon.ai) | Business Intelligence | AI platform for business intelligence and analytics | Data analysis, business insights, performance optimization |
