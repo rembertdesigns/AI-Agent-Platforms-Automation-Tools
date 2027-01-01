@@ -2260,6 +2260,7 @@ AI agents designed to enhance customer service operations through automated supp
 | Name | Category | Description | Notable Features |
 |------|----------|-------------|------------------|
 | [Ada](https://ada.cx/) | Customer Support | AI-powered customer service platform for automated support and resolution | Automated resolution, conversation AI, multi-channel support |
+| [ChatPine](https://chatpine.com/skills) | Customer Support | Answers website questions using approved help material | FAQ testing, widget installation, human handoff |
 | [Agentforce Service Agent](https://salesforce.com/products/agentforce/) | Enterprise Support | Salesforce's AI agent for customer service automation and case management | CRM integration, case automation, enterprise-grade support |
 | [Air AI](https://air.ai/) | Voice Support | AI-powered voice agent for phone-based customer service | Voice interaction, phone support, conversational AI |
 | [Amelia AI](https://amelia.ai/) | Enterprise Support | Conversational AI platform for enterprise customer service automation | Enterprise integration, intelligent automation, omnichannel support |
