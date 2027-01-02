@@ -805,6 +805,7 @@ AI agents purpose-built for workflow automation, CRM, sales, HR, and general bus
 | [Moveworks](https://www.moveworks.com/) | Enterprise Automation | IT/HR/service desk agent for large organizations | Automated ticketing, resolution, employee self-service |
 | [MultiOn](https://www.multion.ai/) | Personal Agent | Multi-purpose web assistant for bookings/orders | Automation for bookings, orders |
 | [Notion AI](https://www.notion.so/product/ai) | Productivity | Workspace AI for writing, planning, and automation | Content generation, database queries, workflow automation |
+| [obop Assistant](https://github.com/SpaceCorps/obop#ai-and-approvals) | CRM | Summarizes open leads and proposes new sales records | Pipeline totals, field masking, human approval for proposed changes |
 | [Ottogrid AI](https://ottogrid.com) | Spreadsheet Assistant | AI assistant for spreadsheet automation and data analysis | Spreadsheet automation, data processing, formula generation |
 | [PageOn AI](https://pageon.ai) | Web Assistant | AI assistant for web page optimization and management | Page analysis, content optimization, web automation |
 | [Perplexity Labs](https://labs.perplexity.ai) | Research Assistant | AI research assistant for information discovery and analysis | Research automation, information synthesis, knowledge discovery |
